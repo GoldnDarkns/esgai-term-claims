@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ESGAI · Term Claims
 
-## Getting Started
+Feasibility portal for an **insurer-controlled term-life death claims copilot** across **India, UAE, and Germany/EU**, including cross-border cases.
 
-First, run the development server:
+**Programme verdict: Conditional GO** — AI assists evidence work; named humans retain settlement authority. Fully autonomous multinational settlement is a **NO-GO**.
+
+![Next.js](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![Tailwind](https://img.shields.io/badge/Tailwind-4-38bdf8)
+
+## What this is
+
+An executive / academic **feasibility deliverable** (not a production claims system) that walks through:
+
+| Area | Contents |
+|------|----------|
+| **Decision** | Board-level Conditional GO, launch gates, claim archetypes |
+| **AI fit** | What / why / where AI runs — and hard HITL limits |
+| **Architecture** | L0–L4 layers (inline L0 SVG + Eraser L1–L4 exports) |
+| **Document authenticity** | Triage score pipeline — never a fraud/law verdict |
+| **Knowledge graph** | Neo4j (optional) + in-memory isomorphic seed + React Flow |
+| **Country packs** | India (TAT, §45, DPDP), UAE (perimeter first), Germany/EU |
+| **Cross-border** | Case lab + dockets (claimant + regulator packs) |
+| **Change & ESG** | Adoption, RACI, E/S/G ledger |
+| **Cloud · ROI · patent** | Landing zones, interactive ROI, EPO posture |
+
+## Quick start
 
 ```bash
+cd esgai-app   # if you cloned a parent folder; otherwise repo root
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) (or the port shown in the terminal).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The knowledge graph **works without Docker** via an in-memory seed (demo claim `CLM-2026-0912`).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Optional Neo4j
 
-## Learn More
+```bash
+cp .env.example .env.local   # edit credentials if needed
+npm run kg:up                # docker compose
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run kg:down              # stop Neo4j
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+  app/                 # Next.js App Router + API routes (/api/kg/*)
+  components/          # Portal UI, hero, architecture L0, KG canvas
+  lib/kg/              # Types, seed ontology, memory store, Neo4j driver
+public/assets/         # Architecture diagram exports (L1–L4)
+docker-compose.yml     # Optional Neo4j
+```
 
-## Deploy on Vercel
+## Design principles (locked)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Claims-only** — not underwriting.
+2. **AI recommends** — named humans settle; CRC for repudiation; XB Legal for jurisdiction mismatch.
+3. **Authenticity = triage** — prioritise / flag; never declare fraud as law.
+4. **No silent law-pick** — nationality alone does not set governing law.
+5. **Remains ≠ entitlement** — repatriation track is separate from claim entitlement.
+6. **Country packs own rules** — cross-border overseer routes and escalates only.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Dev server |
+| `npm run build` | Production build |
+| `npm run start` | Serve production build |
+| `npm run lint` | ESLint |
+| `npm run kg:up` | Start Neo4j via Docker |
+| `npm run kg:down` | Stop Neo4j |
+
+## Environment
+
+See [`.env.example`](.env.example). **Never commit** `.env.local` (already gitignored).
+
+| Variable | Purpose |
+|----------|---------|
+| `NEO4J_URI` | Bolt URI (default `bolt://localhost:7687`) |
+| `NEO4J_USER` / `NEO4J_PASSWORD` | Neo4j auth |
+| `KG_MODE` | e.g. `auto` — fall back to memory if Neo4j unreachable |
+
+## Disclaimer
+
+Regulatory and operational content is for **feasibility / education**. Validate with local counsel, insurer data contracts, and regulator-facing review before any production use. ROI figures in the portal are **illustrative inputs**, not audited forecasts.
+
+## License
+
+Private course / portfolio deliverable unless otherwise stated by the author.

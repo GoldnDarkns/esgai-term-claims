@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">ESGAI L0 Agentic Claims Architecture</title>
+  <desc id="desc">Clean layered architecture: claimant, orchestrator, specialist agents including authenticity and knowledge graph, HITL gates, and core systems below without overlap.</desc>
+  <defs>
+    <style>
+      .t { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+      .h { font-size: 22px; font-weight: 700; fill: #163f31; }
+      .s { font-size: 13px; font-weight: 700; fill: #1a1f1c; }
+      .b { font-size: 11px; fill: #5a645e; }
+      .l { font-size: 10px; fill: #4a5560; }
+      .w { font-size: 11px; font-weight: 600; fill: #fff; }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="980" fill="#f7f5f0"/>
+  <text x="28" y="36" class="t h">Agentic AI Death Claims Settlement</text>
+  <text x="28" y="56" class="t b">B2C Term Life · Human-in-the-Loop · Authenticity · Knowledge Graph · Cross-Border Aware</text>
+
+  <!-- Claimant -->
+  <rect x="24" y="80" width="220" height="420" rx="14" fill="#eef6fb" stroke="#90caf9" stroke-width="1.5"/>
+  <text x="40" y="106" class="t s">Claimant Channel</text>
+  <rect x="44" y="124" width="180" height="70" rx="10" fill="#fff" stroke="#64b5f6"/>
+  <text x="56" y="152" class="t s">Claimant Portal</text>
+  <text x="56" y="170" class="t b">Bereaved family / beneficiaries</text>
+  <rect x="44" y="210" width="180" height="260" rx="10" fill="#fff" stroke="#bbdefb"/>
+  <text x="56" y="234" class="t s">Portal actions</text>
+  <text x="56" y="258" class="t b">" Upload death certificate</text>
+  <text x="56" y="278" class="t b">" KYC submission</text>
+  <text x="56" y="298" class="t b">" Policy lookup</text>
+  <text x="56" y="318" class="t b">" Claim status</text>
+  <text x="56" y="338" class="t b">" Human review request</text>
+  <text x="56" y="358" class="t b">" Appeal / grievance</text>
+  <text x="56" y="378" class="t b">" EN / HI / AR</text>
+
+  <!-- Orchestrator -->
+  <rect x="268" y="80" width="240" height="420" rx="14" fill="#f4f0fb" stroke="#b39ddb" stroke-width="1.5"/>
+  <text x="284" y="106" class="t s">Orchestration Layer</text>
+  <rect x="288" y="124" width="200" height="110" rx="12" fill="#ede7f6" stroke="#7e57c2"/>
+  <text x="304" y="156" class="t s">Orchestrator Agent</text>
+  <text x="304" y="176" class="t b">Routes cases</text>
+  <text x="304" y="194" class="t b">Complexity class</text>
+  <text x="304" y="212" class="t b">XB + KG flags</text>
+  <rect x="288" y="252" width="200" height="220" rx="10" fill="#fff8e1" stroke="#f9a825"/>
+  <text x="304" y="278" class="t s" fill="#9a3412">Cross-Border Scenario</text>
+  <text x="304" y="302" class="t b">Policy country `</text>
+  <text x="304" y="320" class="t b">place of death `</text>
+  <text x="304" y="338" class="t b">claimant residence `</text>
+  <text x="304" y="356" class="t b">payout bank</text>
+  <text x="304" y="384" class="t b">Example: EU policy,</text>
+  <text x="304" y="402" class="t b">death in India,</text>
+  <text x="304" y="420" class="t b">family claims from UAE</text>
+  <text x="304" y="448" class="t b">’ escalate to XB Legal</text>
+
+  <!-- Agents -->
+  <rect x="532" y="80" width="460" height="420" rx="14" fill="#f1faf3" stroke="#81c784" stroke-width="1.5"/>
+  <text x="548" y="106" class="t s">Specialist AI Agents (recommend only)</text>
+
+  <rect x="552" y="124" width="200" height="70" rx="10" fill="#fff" stroke="#66bb6a"/>
+  <text x="566" y="152" class="t s">Document Intake</text>
+  <text x="566" y="170" class="t b">&amp; OCR Agent</text>
+
+  <rect x="772" y="124" width="200" height="70" rx="10" fill="#fff" stroke="#66bb6a"/>
+  <text x="786" y="152" class="t s">Identity &amp; Beneficiary</text>
+  <text x="786" y="170" class="t b">Verification Agent</text>
+
+  <rect x="552" y="210" width="200" height="70" rx="10" fill="#fff" stroke="#66bb6a"/>
+  <text x="566" y="238" class="t s">Policy &amp; Coverage</text>
+  <text x="566" y="256" class="t b">Eligibility Agent</text>
+
+  <rect x="772" y="210" width="200" height="70" rx="10" fill="#fff8e1" stroke="#fb8c00"/>
+  <text x="786" y="238" class="t s">Fraud &amp; Anomaly</text>
+  <text x="786" y="256" class="t b">Risk Agent</text>
+
+  <rect x="552" y="296" width="200" height="70" rx="10" fill="#fff8e1" stroke="#f9a825"/>
+  <text x="566" y="324" class="t s">Document Authenticity</text>
+  <text x="566" y="342" class="t b">Model (triage only)</text>
+
+  <rect x="772" y="296" width="200" height="70" rx="10" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="786" y="324" class="t s">Knowledge Graph</text>
+  <text x="786" y="342" class="t b">Grounding (Neo4j)</text>
+
+  <rect x="552" y="382" width="200" height="70" rx="10" fill="#fff" stroke="#66bb6a"/>
+  <text x="566" y="410" class="t s">ESG &amp; Ethics</text>
+  <text x="566" y="428" class="t b">Guardrail Agent</text>
+
+  <rect x="772" y="382" width="200" height="70" rx="10" fill="#fff" stroke="#66bb6a"/>
+  <text x="786" y="410" class="t s">Settlement Recommend</text>
+  <text x="786" y="428" class="t b">never final authority</text>
+
+  <!-- HITL -->
+  <rect x="1020" y="80" width="356" height="420" rx="14" fill="#fdf2f7" stroke="#f06292" stroke-width="1.5"/>
+  <text x="1036" y="106" class="t s">Human-in-the-Loop · Authority</text>
+
+  <polygon points="1198,150 1298,200 1198,250 1098,200" fill="#fce4ec" stroke="#ec407a"/>
+  <text x="1148" y="196" class="t s" text-anchor="middle">Claims Adjuster</text>
+  <text x="1148" y="214" class="t b" text-anchor="middle">Reviews AI package</text>
+
+  <polygon points="1198,280 1298,330 1198,380 1098,330" fill="#fce4ec" stroke="#ec407a"/>
+  <text x="1148" y="322" class="t s" text-anchor="middle">Claims Review Committee</text>
+  <text x="1148" y="340" class="t b" text-anchor="middle">Repudiation only</text>
+
+  <polygon points="1198,410 1298,450 1198,490 1098,450" fill="#fff8e1" stroke="#f9a825"/>
+  <text x="1148" y="444" class="t s" text-anchor="middle">XB Legal &amp; Compliance</text>
+  <text x="1148" y="462" class="t b" text-anchor="middle">Jurisdiction escalation</text>
+
+  <!-- Outcomes - clearly below HITL, no overlap -->
+  <rect x="1020" y="540" width="356" height="140" rx="14" fill="#f1f9f8" stroke="#4db6ac" stroke-width="1.5"/>
+  <text x="1036" y="568" class="t s">Final Human Outcomes</text>
+  <rect x="1050" y="590" width="140" height="64" rx="10" fill="#c8e6c9" stroke="#43a047"/>
+  <text x="1120" y="628" class="t s" text-anchor="middle">Payout</text>
+  <rect x="1220" y="590" width="140" height="64" rx="10" fill="#ffcdd2" stroke="#e53935"/>
+  <text x="1290" y="628" class="t s" text-anchor="middle">Rejection</text>
+
+  <!-- Core systems - FULL WIDTH BELOW, no overlap -->
+  <rect x="24" y="540" width="968" height="140" rx="14" fill="#fafafa" stroke="#90a4ae" stroke-width="1.5"/>
+  <text x="40" y="568" class="t s">Core Systems of Record</text>
+
+  <rect x="48" y="590" width="170" height="64" rx="10" fill="#fff" stroke="#90a4ae"/>
+  <text x="133" y="618" class="t s" text-anchor="middle">Policy Admin</text>
+  <text x="133" y="636" class="t b" text-anchor="middle">read-only snapshot</text>
+
+  <rect x="238" y="590" width="170" height="64" rx="10" fill="#fff" stroke="#90a4ae"/>
+  <text x="323" y="618" class="t s" text-anchor="middle">Document Vault</text>
+  <text x="323" y="636" class="t b" text-anchor="middle">hash + quarantine</text>
+
+  <rect x="428" y="590" width="170" height="64" rx="10" fill="#fff" stroke="#90a4ae"/>
+  <text x="513" y="618" class="t s" text-anchor="middle">Case Management</text>
+  <text x="513" y="636" class="t b" text-anchor="middle">workflow state</text>
+
+  <rect x="618" y="590" width="170" height="64" rx="10" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="703" y="618" class="t s" text-anchor="middle">Knowledge Graph</text>
+  <text x="703" y="636" class="t b" text-anchor="middle">Neo4j / memory</text>
+
+  <rect x="808" y="590" width="164" height="64" rx="10" fill="#fff" stroke="#90a4ae"/>
+  <text x="890" y="618" class="t s" text-anchor="middle">Audit &amp; Explain</text>
+  <text x="890" y="636" class="t b" text-anchor="middle">immutable ledger</text>
+
+  <!-- Flows - simple non-crossing -->
+  <path d="M244 200 H268" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" fill="none"/>
+  <text x="246" y="192" class="t l">submit</text>
+
+  <path d="M508 180 H532" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" fill="none"/>
+  <text x="510" y="172" class="t l">fan-out</text>
+
+  <path d="M992 360 H1020" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" fill="none"/>
+  <text x="994" y="352" class="t l">AI recommends</text>
+
+  <path d="M1198 250 V280" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" fill="none"/>
+  <text x="1206" y="268" class="t l">repudiation?</text>
+
+  <path d="M1298 330 H1340 V470 H1298" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arrowR)" fill="none"/>
+  <text x="1344" y="400" class="t l" fill="#b91c1c">deny</text>
+
+  <path d="M1098 330 H1060 V622 H1050" stroke="#163f31" stroke-width="1.5" marker-end="url(#arrow)" fill="none"/>
+  <text x="1040" y="520" class="t l">approve</text>
+
+  <path d="M1198 490 V540" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)" fill="none"/>
+
+  <path d="M134 500 V540" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#arrow)" fill="none"/>
+  <text x="140" y="524" class="t l">docs</text>
+
+  <path d="M388 500 V540" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#arrow)" fill="none"/>
+  <text x="394" y="524" class="t l">case</text>
+
+  <path d="M872 452 V540" stroke="#6366f1" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#arrow)" fill="none"/>
+  <text x="878" y="520" class="t l">ground</text>
+
+  <!-- Legend / note -->
+  <rect x="24" y="710" width="1352" height="240" rx="14" fill="#fff" stroke="#d9d3c6"/>
+  <text x="44" y="742" class="t s">How layers connect (no overlap layout)</text>
+  <text x="44" y="770" class="t b">1. Claimant Channel writes to Intake ’ Orchestrator.</text>
+  <text x="44" y="792" class="t b">2. Specialist agents including Authenticity Model + Knowledge Graph ground evidence (recommend only).</text>
+  <text x="44" y="814" class="t b">3. HITL diamonds hold decision authority; CRC for deny; XB Legal on jurisdiction mismatch.</text>
+  <text x="44" y="836" class="t b">4. Core Systems of Record sit on their own row beneath all upper layers  Policy Admin, Vault, Case, KG, Audit.</text>
+  <text x="44" y="858" class="t b">5. Final outcomes (Payout / Rejection) are issued only after human authority.</text>
+  <text x="44" y="890" class="t b">Legend: solid arrows = primary flow · dashed = systems writeback · yellow = XB / authenticity caution · pink = human gates</text>
+  <text x="44" y="922" class="t b">Clean L0 replacement for the Eraser export (Core Systems no longer overlays Orchestration or Agents).</text>
+</svg>
