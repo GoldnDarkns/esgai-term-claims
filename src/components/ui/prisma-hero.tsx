@@ -1,8 +1,8 @@
 "use client";
 
-import { motion, useInView } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import { useRef, type CSSProperties } from "react";
+import { type CSSProperties } from "react";
 import { cn } from "@/lib/utils";
 
 /* ---------------- WordsPullUp ---------------- */
@@ -19,20 +19,19 @@ export const WordsPullUp = ({
   showAsterisk = false,
   style,
 }: WordsPullUpProps) => {
-  const ref = useRef<HTMLDivElement>(null);
-  const isInView = useInView(ref, { once: true });
   const words = text.split(" ");
 
   return (
-    <div ref={ref} className={cn("inline-flex flex-wrap", className)} style={style}>
+    <div className={cn("inline-flex flex-wrap", className)} style={style}>
       {words.map((word, i) => {
         const isLast = i === words.length - 1;
         return (
           <motion.span
             key={`${word}-${i}`}
-            initial={{ y: 20, opacity: 0 }}
-            animate={isInView ? { y: 0, opacity: 1 } : {}}
-            transition={{ duration: 0.6, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
+            // Start visible so a blocked/slow JS bundle never leaves a black screen.
+            initial={{ y: 8, opacity: 1 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.5, delay: i * 0.06, ease: [0.16, 1, 0.3, 1] }}
             className="relative inline-block"
             style={{ marginRight: isLast ? 0 : "0.25em" }}
           >
@@ -64,9 +63,6 @@ export const WordsPullUpMultiStyle = ({
   className = "",
   style,
 }: WordsPullUpMultiStyleProps) => {
-  const ref = useRef<HTMLDivElement>(null);
-  const isInView = useInView(ref, { once: true });
-
   const words: { word: string; className?: string }[] = [];
   segments.forEach((seg) => {
     seg.text.split(" ").forEach((w) => {
@@ -76,16 +72,15 @@ export const WordsPullUpMultiStyle = ({
 
   return (
     <div
-      ref={ref}
       className={cn("inline-flex flex-wrap justify-center", className)}
       style={style}
     >
       {words.map((w, i) => (
         <motion.span
           key={`${w.word}-${i}`}
-          initial={{ y: 20, opacity: 0 }}
-          animate={isInView ? { y: 0, opacity: 1 } : {}}
-          transition={{ duration: 0.6, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
+          initial={{ y: 8, opacity: 1 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ duration: 0.5, delay: i * 0.06, ease: [0.16, 1, 0.3, 1] }}
           className={cn("inline-block", w.className)}
           style={{ marginRight: "0.25em" }}
         >
@@ -132,12 +127,13 @@ export function PrismaHero({
 }: PrismaHeroProps) {
   return (
     <section className={cn("h-screen w-full", className)}>
-      <div className="relative h-full w-full overflow-hidden rounded-2xl md:rounded-[2rem]">
+      <div className="relative h-full w-full overflow-hidden rounded-2xl bg-[#16110c] md:rounded-[2rem]">
         <video
           autoPlay
           loop
           muted
           playsInline
+          preload="metadata"
           className="absolute inset-0 h-full w-full object-cover"
           src={videoSrc}
         />
@@ -172,7 +168,7 @@ export function PrismaHero({
           <div className="grid grid-cols-12 items-end gap-4">
             <div className="col-span-12 lg:col-span-7">
               <motion.p
-                initial={{ y: 12, opacity: 0 }}
+                initial={{ y: 8, opacity: 1 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                 className="mb-2 text-[10px] font-semibold uppercase tracking-[0.28em] sm:text-xs"
@@ -190,7 +186,7 @@ export function PrismaHero({
 
             <div className="col-span-12 flex flex-col gap-5 pb-6 lg:col-span-5 lg:pb-10">
               <motion.p
-                initial={{ y: 20, opacity: 0 }}
+                initial={{ y: 12, opacity: 1 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="text-xs text-primary/80 sm:text-sm md:text-base"
@@ -201,7 +197,7 @@ export function PrismaHero({
 
               <motion.button
                 type="button"
-                initial={{ y: 20, opacity: 0 }}
+                initial={{ y: 12, opacity: 1 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}
                 onClick={onCtaClick}
