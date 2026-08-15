@@ -87,6 +87,10 @@ See [`.env.example`](.env.example). **Never commit** `.env.local` (already gitig
 | `NEO4J_USER` / `NEO4J_PASSWORD` | Neo4j auth |
 | `KG_MODE` | e.g. `auto` — fall back to memory if Neo4j unreachable |
 
+## Presentation
+
+Demo / viva scripts (2-minute pitch + page-by-page walkthrough): see **[SPEECH.md](SPEECH.md)**.
+
 ## Disclaimer
 
 Regulatory and operational content is for **feasibility / education**. Validate with local counsel, insurer data contracts, and regulator-facing review before any production use. ROI figures in the portal are **illustrative inputs**, not audited forecasts.
