@@ -1,198 +1,292 @@
-# ESGAI · Presentation Speeches
+# ESGAI · Page-by-page speech
 
-Use these as spoken scripts, not slides. The **full speech** is the one that explains the whole programme. The **board pitch** is the same argument compressed.
+Click the portal **only when the script says NEXT**. One page, one beat. Point at the thing named under **Point at**, then speak. Do not read tables.
 
-**How to deliver:** one idea per breath. Point at one card, then talk. Do not read tables.
+**Route:** Hero → 01 Decision → 02 AI fit → 03 Architecture → Document authenticity → Knowledge graph → 04 India → 05 UAE → 06 Germany / EU → 07 Case lab → 08 Dockets → 09 Change & ESG → 10 Cloud, ROI & patent → back to hero (optional).
 
 ---
 
-## Full speech — explain everything (~8–10 minutes)
+## Page 1 — Landing (hero)
 
-*Click through the portal as you go. Pause marks are in brackets.*
+**You are on:** the cinematic home screen. Title **ESGAI**. Button **Enter the portal**.
 
-### Opening — hero
+**Point at:** the title, then the line **Term claims · Conditional GO**.
 
-Good evening. This portal is **ESGAI**: a feasibility study for an insurer-controlled **term-life death claims** copilot, for bereaved families in **India, the UAE, and Germany / the EU**, including the hard cases that cross those borders.
+**Say:**
 
-A death claim is not a chatbot ticket. A family has just lost someone. They need a clear checklist, a named person, and a fair timeline. The insurer needs something else: evidence that is grounded, jurisdictions that stay honest, and a decision that a human can defend to an Ombudsman or a regulator.
+Good evening. This is **ESGAI** — a feasibility portal for an insurer-controlled **term-life death claims** copilot. It is for bereaved families in **India, the UAE, and Germany / the EU**, including deaths that cross those borders.
 
-So the question is not “can AI process claims?” The question is: *can we assist this work without building a multinational claims judge?* [pause]
+A death claim is not a chatbot ticket. The family needs a clear checklist, a named person, and a fair timeline. The insurer needs grounded evidence and a decision a human can defend.
 
-Our answer is a **Conditional GO**.
+The question is not “can AI process claims?” It is: *can we assist this work without building a multinational claims judge?*
 
-### 01 Decision
+Our answer is on this screen: **Conditional GO**.
 
-This is the board page. The verdict is **Conditional GO** — not a blank cheque.
+**NEXT →** click **Enter the portal**. You land on **01 Decision**.
 
-Three independently governed country solutions. One restricted cross-border overseer. **Zero** autonomous adverse decisions. **Six** production gates that must close before go-live.
+---
 
-What that means for a family: one portal, grief-aware language, a checklist sourced from the policy and the law — never invented by a model — a named contact, and a right to human review if AI holds a document. Cross-border families get **one combined docket**, not three conflicting emails.
+## Page 2 — 01 Decision
 
-What that means for the adjuster and CRC: a workbench of evidence, authenticity scores, and knowledge-graph citations. The recommendation is **options, gaps, and sources** — not a rubber stamp. Overrides are logged. SIU still exists.
+**You are on:** sidebar **01 Decision**. Headline *Proceed—behind jurisdiction-specific gates.* Big **CONDITIONAL GO** card. Four stats underneath.
 
-The six gates are the conditions on the GO. Legal perimeter sign-off per country. A real policy and clause corpus. Authenticity model validation on a shadow dual-run. A complete knowledge graph with audited citations. Proof that humans actually judge, not click “accept.” And a cross-border boundary test: EU dies in India — no silent governing-law pick, no apostille-only shortcut.
+**Point at:** the **CONDITIONAL GO** card, then the four numbers: **3 / 1 / 0 / 6**.
 
-If those gates stay open, we do not go live. That is what “conditional” means.
+**Say:**
 
-Pilot first on a **domestic India natural death with complete documents**. Freeze straight-through processing inside Section 45. Route UAE by legal perimeter before any model prompt. Treat the EU-dies-in-India case as overseer-mandatory. And if fraud is suspected, AI only triages the queue — it never declares fraud as law.
+This is the board answer. **Conditional GO** — not a blank cheque.
 
-### 02 AI fit
+**Three** independently governed country solutions. **One** restricted cross-border overseer. **Zero** autonomous adverse decisions. **Six** production gates that must close before go-live.
 
-Here we draw the line: **automate the evidence work, not the authority.**
+For the family: one portal, a checklist sourced from policy and law — never invented by a model — a named contact, and a right to human review. Cross-border families get **one combined docket**, not three conflicting emails.
 
-What AI does: extract facts from certificates, hospital records, KYC; score document integrity; retrieve policy clauses and country rules from a knowledge graph; build a chronology; flag contradictions; draft communications with citations; route to SIU, legal, or the cross-border overseer.
+For the adjuster: options, gaps, and sources — not a rubber stamp. SIU still exists.
 
-Why: less adjuster time on repetitive comparison, fewer “please resend” cycles, consistent requirements, earlier escalation when contestability or a jurisdiction conflict appears, and an audit trail of what the model saw versus what the human decided.
+The six gates *are* the condition. Legal sign-off. Real policy corpus. Authenticity dual-run. Complete knowledge graph. Proof humans actually judge. And a cross-border test: EU dies in India — no silent law-pick, no apostille-only shortcut. If a gate is open, we do not go live.
 
-Where it runs: intake, quarantine and OCR, authenticity, checklist, chronology, QA, drafts. Where it does **not** run: settlement, repudiation, fraud findings, governing-law picks, or legal interpretation of a cross-border clash.
+**NEXT →** sidebar **02 AI fit**.
 
-The hard HITL limits sit on this page for a reason. No invented document demand without a citation. No adverse outcome from a score alone. No silent resolution when documents or jurisdictions disagree. No rubber-stamp human-in-the-loop. The claimant can demand a human. And there is a kill switch if false positives spike on vulnerable cohorts.
+---
 
-That is the spine of the whole programme.
+## Page 3 — 02 AI fit
 
-### 03 Architecture
+**You are on:** sidebar **02 AI fit**. Headline *Automate the evidence work—not the authority.* Three cards: What / Why / Where.
+
+**Point at:** the three cards, then the red **HITL** card lower down.
+
+**Say:**
+
+Here is the line. **Automate the evidence work, not the authority.**
+
+**What** AI does: extract facts, score document integrity, retrieve rules from a knowledge graph, build chronology, draft with citations, route to specialists.
+
+**Why:** fewer resend cycles, consistent requirements, earlier escalation, an audit of what the model saw versus what the human decided.
+
+**Where:** intake, OCR, authenticity, checklist, drafts. **Not** settlement, repudiation, fraud findings, or governing-law picks.
+
+Hard limits — this is the spine. No invented demand without a citation. No adverse outcome from a score alone. No silent conflict resolution. No rubber-stamp human-in-the-loop. Claimant can demand a human. Kill switch if false positives spike on vulnerable people.
+
+**NEXT →** sidebar **03 Architecture**.
+
+---
+
+## Page 4 — 03 Architecture
+
+**You are on:** sidebar **03 Architecture**. The **L0** flow diagram.
+
+**Point at:** L0, left to right — portal → authenticity + graph → country packs → overseer → recommendation → human.
+
+**Say:**
 
 Shared foundation, isolated country authority.
 
-Look at **L0**. The family uploads. Intake hardens the file. Authenticity scores it. The knowledge graph grounds what is required. The **country pack** owns the rules. If facts span borders, a restricted **overseer** routes and escalates — it does not become a fourth jurisdiction. Then a recommendation. Then a **named human**.
+The family uploads. Intake hardens the file. Authenticity scores it. The knowledge graph grounds what is required. The **country pack** owns the rules. If facts span borders, a restricted **overseer** routes and escalates — it is not a fourth jurisdiction. Then a recommendation. Then a **named human**.
 
-Country packs own law, timers, language, and appeal paths. The overseer only connects facts and opens verification tasks. Humans decide. That layering is the architecture, not a diagram decoration.
+Country packs own law, timers, language, appeal. The overseer only connects facts. Humans decide.
 
-### Document authenticity
+**NEXT →** sidebar **Document authenticity** (under Models).
 
-This model sits in evidence, after quarantine, before any recommendation.
+---
 
-It is a **triage signal**, not a fraud verdict, not a settlement.
+## Page 5 — Document authenticity
 
-The pipeline is seven steps. Ingest and hash. Classify the document type so an Indian civil death certificate is not treated as a medical cause form. Extract fields with per-field confidence. Score forensic and consistency signals. Cross-check identity and dates against the policy. Open a legalisation path if the country pack requires apostille, consular attestation, or Germany-specific verification. Then a human gate.
+**You are on:** sidebar **Document authenticity**. Operating rule: *Authenticity score = triage signal.* Score-band table further down.
 
-High trust — roughly 85 and above — continues with light QA. Medium holds auto-progress. Low goes to investigation. Critical is a hard stop. Cross-border death certificates **always** keep a human verification reserve.
+**Point at:** the operating-rule card, then the **High / Medium / Low / Critical** table.
 
-The model may say “investigation recommended.” It must never write “fraudulent” as a finding. CRC still owns repudiation.
+**Say:**
 
-Worked example, which you will see again in the case lab: EU policyholder dies in India; family uploads from the UAE. The classifier splits civil certificate from medical cause. A medium seal score goes to an adjuster. The overseer opens verification. Nobody treats the score as governing law or as an automatic denial.
+This model sits after quarantine, before any recommendation. It is a **triage signal** — not a fraud verdict, not a settlement.
 
-### Knowledge graph
+Seven steps: hash the file, classify the type so a civil death certificate is not treated as a medical cause form, extract fields, score forensics, cross-check identity and dates, open legalisation if the country requires it, then a human gate.
 
-Documents alone are not enough. Claims are **relationships**: who died, where, which policy, which law, which exclusions, which documents, which gates.
+High trust continues. Medium holds. Low goes to investigation. Critical is a hard stop. Cross-border death certificates **always** keep a human reserve.
 
-Without a graph, an agent flattens all of that into disconnected text and starts inventing. With a property graph, a recommendation can traverse typed edges and **cite real nodes**.
+The model may say “investigation recommended.” It must never write “fraudulent.” CRC still owns repudiation.
 
-We use **Neo4j** as the primary store, with an in-memory isomorphic seed so this demo never depends on Docker. Agents retrieve a neighbourhood — GraphRAG — then prompt only with cited nodes. Conflicts stay visible. Human decisions write back as Decision nodes. Nothing is silently resolved.
+**NEXT →** sidebar **Knowledge graph**.
 
-That is how we keep the copilot grounded instead of fluent.
+---
 
-### 04 India
+## Page 6 — Knowledge graph
+
+**You are on:** sidebar **Knowledge graph**. Live graph canvas and node counts. Demo claim **CLM-2026-0912**.
+
+**Point at:** the graph, then one relationship chain if visible (policy → jurisdiction → rules → documents).
+
+**Say:**
+
+Documents alone are not enough. Claims are **relationships**: who died, where, which policy, which law, which exclusions, which gates.
+
+Without a graph, an agent flattens that into text and starts inventing. With this graph, a recommendation **cites real nodes**. Conflicts stay visible. Nothing is silently resolved.
+
+Neo4j is the real store. This demo uses an in-memory seed so it never depends on Docker. That is GraphRAG for regulated claims: retrieve the neighbourhood, prompt only with citations, write the human decision back.
+
+**NEXT →** sidebar **04 India**.
+
+---
+
+## Page 7 — 04 India
+
+**You are on:** sidebar **04 India**. Headline *Claims authority stays with the insurer.* Binding-rules card and 8-state workflow table.
+
+**Point at:** the binding-rules card (TAT, Section 45, DPDP), then the 8-state table.
+
+**Say:**
 
 India mode: **claims authority stays with the insurer.**
 
-Binding rules the family and the desk both feel. About 15 days for a simple settlement, about 45 if we investigate. **Section 45**: after three years, with exceptions, you cannot repudiate for misstatement — so inside that window there is no straight-through processing without legal. Core decisions cannot be outsourced. **DPDP** notices and purpose limitation from day zero. The civil death certificate is **not** the medical cause record. The Ombudsman path stays open.
+About **15 days** simple, **45** if we investigate. **Section 45** — after three years, with exceptions, you cannot repudiate for misstatement, so inside that window there is no straight-through processing without legal. Core decisions cannot be outsourced. **DPDP** from day zero. The civil death certificate is **not** the medical cause record. Ombudsman path stays open.
 
-Eight states, in order: intake with a DPDP notice; quarantine, OCR, authenticity; completeness and chronology from the graph; Section 45 assessment; human evidence review; a recommendation of options and gaps only; a named decision; then payout or appeal against the TAT clock.
+Eight states: intake, authenticity, completeness, Section 45 flag, human review, options-and-gaps recommendation, named decision, then payout or appeal on the TAT clock.
 
-No-gos: vendor or AI settles; invented document lists; treating an early claim as fraud by default; hiding medical-cause data where only a civil certificate is required.
+No-gos: vendor or AI settles; invented document lists; treating an early claim as fraud by default.
 
-### 05 UAE
+**NEXT →** sidebar **05 UAE**.
+
+---
+
+## Page 8 — 05 UAE
+
+**You are on:** sidebar **05 UAE**. Start with **perimeter**: Federal vs DIFC vs ADGM.
+
+**Point at:** the perimeter / Federal–DIFC–ADGM card.
+
+**Say:**
 
 UAE does not start with a model. It starts with **perimeter**.
 
-Federal, DIFC, or ADGM — licensing, data rules, and which court you are actually in — **before** any prompt. Then Arabic and English parity. PDPL. Sanctions and AML on every payout corridor. CBUAE-aligned **meaningful human oversight** on high-impact paths.
+Federal, DIFC, or ADGM — which licence, which data rules, which court — **before** any prompt. Then Arabic and English parity, PDPL, sanctions on every payout, and CBUAE **meaningful human oversight** on high-impact paths.
 
-If we cannot classify the perimeter, we do not assist. Route first; then help.
+If we cannot classify the perimeter, we do not assist. Route first. Then help.
 
-### 06 Germany / EU
+**NEXT →** sidebar **06 Germany / EU**.
 
-This is an assisted workbench with contestability built in.
+---
 
-**VVG**: prompt acknowledgement, specific information requests, reasoned decisions, payment without undue delay. **GDPR** and a DPIA, because this is bereavement and health data. **Article 22** analysis whenever an authenticity score or recommendation materially influenced an adverse outcome — human review, explanation, right to contest. **EU AI Act** logging and oversight. **DORA** so the cloud and the model vendors are actually in the ICT register.
+## Page 9 — 06 Germany / EU
 
-The line families and adjusters both need: a Hague **apostille on an Indian death certificate is often necessary and not sufficient** for German practice. Expect sworn translation, consular or issuer verification, a lawyer-certified chain. The score does not replace that path.
+**You are on:** sidebar **06 Germany / EU**. Headline *Assisted workbench with contestability.* Apostille warning card.
 
-### 07 Case lab
+**Point at:** the controls card (VVG, GDPR, Art. 22, AI Act, DORA), then the **apostille is not sufficient** card.
+
+**Say:**
+
+Germany and the EU: an assisted workbench, not an auto-adjudicator.
+
+**VVG** — prompt, specific requests, reasoned decision, pay without delay. **GDPR** and a DPIA, because this is bereavement data. **Article 22** whenever a score or recommendation materially influenced an adverse outcome — human review, explanation, right to contest. **AI Act** logging. **DORA** so vendors are actually on the ICT register.
+
+The line for families and adjusters: a Hague **apostille on an Indian death certificate is often necessary and not sufficient**. Expect translation and issuer or consular verification. The authenticity score does not replace that path.
+
+**NEXT →** sidebar **07 Case lab**.
+
+---
+
+## Page 10 — 07 Case lab (cross-border)
+
+**You are on:** sidebar **07 Case lab**. Headline *Passport is one fact—not the governing rule.*
+
+**Point at:** the headline, then the flagship scenario (EU policy / death in India / claim from UAE).
+
+**Say:**
 
 Passport is **one fact**, not the governing rule.
 
-Flagship case: EU or German policy, death in India, family claiming from the UAE. Connecting facts are policy country, place of death, claimant residence, and payout bank. When they diverge, we escalate to XB Legal. We do not silently pick a law because the passport is EU.
+Flagship case: EU or German policy, death in India, family claiming from the UAE. Connecting facts are policy country, place of death, claimant residence, and payout bank. When they diverge, we escalate to XB Legal. We do not pick a law because the passport is EU.
 
-Hard limits: remains and repatriation are **not** claim entitlement. Medical and police files do not silently travel the world. Conflicts stay on the graph. The overseer routes; country packs still own the decision.
+Remains and repatriation are **not** claim entitlement. Medical and police files do not silently travel the world. The overseer routes. Country packs still own the decision.
 
-### 08 Dockets
+**NEXT →** sidebar **08 Dockets**.
 
-This is what must be in the pack, said plainly.
+---
 
-Always: claim form, death certificate, policy ID, beneficiary KYC and bank, nomination or succession.
+## Page 11 — 08 Dockets
 
-Death abroad: local extract, legalisation trail, translation, police or hospital if unnatural, travel evidence — and a separate remains file that must not be confused with money.
+**You are on:** sidebar **08 Dockets**. Always / death-abroad / EU-dies-in-India packs.
 
-EU dies in India: Indian civil plus medical if the exclusion path needs it, passport trail, heirship under **policy** law, UAE KYC if the payout is in the UAE. Claimant-facing pack and regulator-facing pack stay distinct.
+**Point at:** the **Always** list, then **Death abroad**, then the note that claimant and regulator packs are distinct.
 
-### 09 Change and ESG
+**Say:**
 
-Trust is the scarce resource. Families do not care about our layers. They care whether the insurer is fair and fast. Adjusters will not use a black box. Regulators will not accept a story without an audit trail.
+This is what must be in the pack.
 
-Roadmap, in one breath: mobilise with CRO and CCO sponsorship; design and legal; build and shadow; **domestic India pilot first**; then UAE perimeter; then EU assisted; only then restricted cross-border; then scale with a kill switch tested every quarter.
+**Always:** claim form, death certificate, policy ID, beneficiary KYC and bank, nomination or succession.
 
-ESG is not a label on the cover. **E** — right-sized landing zones, no triplicate OCR, measure carbon per claim. **S** — grief-aware language, Hindi, Arabic, German and English, fairness tests that do not use nationality as a fraud proxy, AI that cuts drudge rather than surprising people out of a desk. **G** — named authority, immutable decisions, vendor accountability, CRO-owned kill switch.
+**Death abroad:** local extract, legalisation trail, translation, police or hospital if unnatural, travel evidence — and a **separate remains file** that is not the money.
 
-### 10 Cloud, ROI, patent
+**EU dies in India:** Indian civil, medical if the exclusion path needs it, passport trail, heirship under **policy** law, UAE KYC if payout is in the UAE.
 
-Data stays in jurisdiction landing zones: India, UAE, Frankfurt, and a restricted global overseer that sees connecting facts — not a merged PII lake.
+Claimant-facing pack and regulator-facing pack stay distinct.
 
-ROI is honest: touch-time and rework only. We do not book fictional “wrongful denial savings.” If the authenticity model later helps SIU, we count it after a shadow baseline, not before.
+**NEXT →** sidebar **09 Change & ESG**.
 
-Patent: workflow diagrams are weak at the EPO. Protect technical effect with counsel — hash chains across legalisation, privacy-preserving cross-border integrity checks, graph-constrained retrieval with immutable write-back. Do not file “AI claims processing.”
+---
 
-### Close
+## Page 12 — 09 Change & ESG
 
-So the whole portal is one argument.
+**You are on:** sidebar **09 Change & ESG**. Headline *Trust is the scarce resource.* Roadmap table and E / S / G cards.
 
-Decision sets the gate. AI fit draws the line. Architecture shows the system. Authenticity and the knowledge graph ground the evidence. Country packs and dockets make it real for families and regulators. Change and cloud show we can deliver it without pretending ESG is a sticker.
+**Point at:** the roadmap (pilot after shadow), then the three ESG cards.
+
+**Say:**
+
+Trust is the scarce resource. Families care whether we are fair and fast. Adjusters will not use a black box. Regulators will not accept a story without an audit trail.
+
+Order of rollout: mobilise, design and legal, build and shadow, **domestic India pilot first**, then UAE, then EU, only then restricted cross-border, then scale. Kill switch tested every quarter.
+
+ESG is not a cover label. **E** — right-sized cloud, no triplicate OCR. **S** — grief-aware language; Hindi, Arabic, German, English; fairness tests that do not use nationality as a fraud proxy. **G** — named authority, immutable decisions, CRO-owned kill switch.
+
+**NEXT →** sidebar **10 Cloud, ROI & patent**.
+
+---
+
+## Page 13 — 10 Cloud, ROI & patent
+
+**You are on:** sidebar **10 Cloud, ROI & patent**. Landing-zone table and ROI card.
+
+**Point at:** the four landing zones, then the ROI note that it is touch-time and rework only.
+
+**Say:**
+
+Data stays in jurisdiction landing zones: India, UAE, Frankfurt, and a restricted overseer that sees connecting facts — not a merged personal-data lake.
+
+ROI is honest: **touch-time and rework only**. We do not book fictional “wrongful denial savings.”
+
+Patent: protect real technical effect with counsel. Do not file “AI claims processing.”
+
+So the whole portal is one argument. Decision set the gate. AI fit drew the line. Architecture showed the system. Authenticity and the graph grounded the evidence. Country packs and dockets made it real. Change and cloud showed we can deliver it.
 
 **Conditional GO** for a governed copilot. **NO-GO** for fully autonomous multinational settlement.
 
 That’s ESGAI. Thank you.
 
----
-
-## Board pitch (~2.5 minutes)
-
-*Same argument, no page-walking. Use if you only have a board slot.*
-
-Good evening. ESGAI asks one question: can an insurer use AI on **term-life death claims** across India, the UAE, and Germany — including deaths abroad — without handing settlement to a model?
-
-A bereaved family needs a plain checklist and a named human. The insurer needs grounded evidence and a decision that survives Ombudsman and regulator review. Those two needs only meet if AI does the **evidence work** and named people keep **authority**.
-
-So the programme verdict is **Conditional GO**. Build a copilot. Do not build a multinational claims judge.
-
-AI extracts, scores document integrity as a **triage signal**, retrieves rules through a **knowledge graph**, builds chronology, and drafts with citations. It does not settle, repudiate, invent requirements, declare fraud as law, or silently pick governing law.
-
-Three country packs stay isolated. **India**: TAT, Section 45, DPDP, civil certificate separate from medical cause. **UAE**: Federal versus DIFC versus ADGM **before** any prompt; bilingual; sanctions on payout. **Germany / EU**: VVG, GDPR Article 22, AI Act logging — and an apostille on an Indian certificate is **not** enough on its own. Cross-border cases get a combined docket and legal escalation. Remains are not entitlement.
-
-We go live only when six gates close: legal perimeters, a real policy corpus, a validated authenticity model, a complete graph, proof of genuine human judgment, and a cross-border fixture that refuses silent law-picking.
-
-That’s the feasibility case. Humans in charge, jurisdictions honest, evidence cited. Thank you.
+**DONE.** Stay on this page for questions — or click **← ESGAI** at the top to return to the hero.
 
 ---
 
-## If they interrupt — six-line spine
+## If they interrupt — which page to jump
 
-1. **Verdict:** Conditional GO for a copilot; NO-GO for an autonomous judge.
-2. **Family:** sourced checklist, named contact, human review, one docket abroad.
-3. **AI:** evidence only — extract, triage, retrieve, draft; never adverse-decide.
-4. **Grounding:** authenticity scores integrity; the graph cites rules; conflicts stay visible.
-5. **Countries:** India TAT/§45/DPDP; UAE perimeter first; Germany apostille-plus-verification.
-6. **Live only if:** six gates close, domestic pilot before cross-border, kill switch works.
+| They ask about… | Go to |
+| --- | --- |
+| The verdict / can we do this? | **01 Decision** |
+| What AI is allowed to do | **02 AI fit** |
+| How the system is built | **03 Architecture** |
+| Fraud / fake documents | **Document authenticity** |
+| How recommendations stay grounded | **Knowledge graph** |
+| India / TAT / Section 45 | **04 India** |
+| DIFC vs Federal | **05 UAE** |
+| Apostille / GDPR | **06 Germany / EU** |
+| EU dies in India | **07 Case lab** |
+| What the family must upload | **08 Dockets** |
+| Trust / rollout / ESG | **09 Change & ESG** |
+| Cost / data residency | **10 Cloud, ROI & patent** |
 
 ---
 
-## Delivery notes
+## Time cuts
 
-| Version | Length | Words | Use |
-| --- | --- | --- | --- |
-| Full speech | 8–10 min | ~1,350 | Viva / portal walkthrough |
-| Board pitch | ~2.5 min | ~280 | Committee slot |
-| Spine | ~45 s | — | Questions, time cut |
-
-Pause after **Conditional GO**, after the HITL line “that is the spine,” and before the closing pair **Conditional GO / NO-GO**.
-
-If time is cut: opening + Decision stats + AI fit limits + one country + case lab + close.
+| Time | Pages to keep |
+| --- | --- |
+| ~10 min | All 13, as written |
+| ~6 min | 1 hero, 2 Decision, 3 AI fit, 5 authenticity, 6 graph, 7 India, 10 case lab, 13 close |
+| ~3 min | Hero + Decision + AI fit + Case lab + close on Cloud |
